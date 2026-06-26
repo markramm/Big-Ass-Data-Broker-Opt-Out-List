@@ -1,0 +1,1310 @@
+{
+ "_meta": {
+  "source": "Big Ass Data Broker Opt-Out List (BADBOOL), Yael Grauer",
+  "source_url": "https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List",
+  "license": "CC BY-NC-SA 4.0",
+  "attribution": "Yael Grauer / BADBOOL",
+  "generated_by": "scripts/parse_to_structured.py (machine-readable view of README.md)",
+  "total": 56,
+  "with_opt_out_url": 51,
+  "crucial": 13
+ },
+ "brokers": [
+  {
+   "name": "BeenVerified",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.beenverified.com/app/optout/search",
+   "links": [
+    {
+     "label": "people search",
+     "url": "https://www.beenverified.com/app/optout/search"
+    },
+    {
+     "label": "property search",
+     "url": "https://www.beenverified.com/app/optout/address-search"
+    }
+   ],
+   "instructions": "Find your information and opt out of [people search](https://www.beenverified.com/app/optout/search) and [property search](https://www.beenverified.com/app/optout/address-search). BeenVerified also owns PeopleLooker and PeopleSmart. Be aware that BeenVerified only allows one opt-out per email address, so you may need to reach out via email for additional opt-outs. You will need to confirm your opt-out request by clicking on a link sent to you via email."
+  },
+  {
+   "name": "CheckPeople",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://checkpeople.com/privacy-rights",
+   "links": [
+    {
+     "label": "privacy rights page",
+     "url": "https://checkpeople.com/privacy-rights"
+    },
+    {
+     "label": "opt out",
+     "url": "https://checkpeople.com/opt-out"
+    }
+   ],
+   "instructions": "First, request a copy of your data by filling out your name and email address under “Right to Know” at CheckPeople's [privacy rights page](https://checkpeople.com/privacy-rights). If CheckPeople has your information, [opt out](https://checkpeople.com/opt-out). You will be required to share your birthdate and full legal name."
+  },
+  {
+   "name": "Clustal",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.clustal.org/privacy-control",
+   "links": [
+    {
+     "label": "Clustal.org",
+     "url": "http://Clustal.org"
+    },
+    {
+     "label": "Privacy Control page",
+     "url": "https://www.clustal.org/privacy-control"
+    }
+   ],
+   "instructions": "Go to [Clustal.org](http://Clustal.org) and look for your information in the top search bar. Click on “view full record” to grab the URL. (This is important, as the original URL will not work.) Then, go to the [Privacy Control page](https://www.clustal.org/privacy-control), enter the URL, and click “remove my info.” Then enter your email address and click “remove my info” again. (Note that if you have more than one listing, you’ll need a different email address for each one.) Lastly, go to your "
+  },
+  {
+   "name": "ClustrMaps",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://clustrmaps.com/bl/opt-out",
+   "links": [
+    {
+     "label": "Find your information",
+     "url": "https://clustrmaps.com/"
+    },
+    {
+     "label": "remove it",
+     "url": "https://clustrmaps.com/bl/opt-out"
+    }
+   ],
+   "instructions": "[Find your information](https://clustrmaps.com/), and then [remove it](https://clustrmaps.com/bl/opt-out). It will ask you to check off anything associated with your account that you want removed."
+  },
+  {
+   "name": "Intelius",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://suppression.peopleconnect.us/login",
+   "links": [
+    {
+     "label": "Find your information",
+     "url": "https://www.intelius.com/"
+    },
+    {
+     "label": "filling out a form",
+     "url": "https://suppression.peopleconnect.us/login"
+    }
+   ],
+   "instructions": "[Find your information](https://www.intelius.com/). Opt out by emailing <support@mailer.intelius.com>, calling 1-888-245-1655, or [filling out a form](https://suppression.peopleconnect.us/login).  If you’re told that Intelius can't find your account, you may need to confirm your mailing address, phone number, old email addresses, or other information via email. (As always, make sure Intelius already has the information before providing it.) Intelius owns Addresses.com, Addresssearch.com, Anywho,"
+  },
+  {
+   "name": "Men Stopping Violence",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.menstoppingviolence.org/opt-out/",
+   "links": [
+    {
+     "label": "search for your name",
+     "url": "https://www.menstoppingviolence.org/people/"
+    },
+    {
+     "label": "the opt-out page",
+     "url": "https://www.menstoppingviolence.org/opt-out/"
+    }
+   ],
+   "instructions": "First, [search for your name](https://www.menstoppingviolence.org/people/). Then enter the URL in [the opt-out page](https://www.menstoppingviolence.org/opt-out/). Click “remove my info,” and add your email address. Click on the confirmation link emailed to you."
+  },
+  {
+   "name": "MyLife",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial",
+    "requires-phone"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": true,
+   "charges_money": false,
+   "opt_out_url": "https://www.mylife.com/privacyrequest",
+   "links": [
+    {
+     "label": "Find your information",
+     "url": "https://www.mylife.com"
+    },
+    {
+     "label": "opt out",
+     "url": "https://www.mylife.com/privacyrequest"
+    }
+   ],
+   "instructions": "[Find your information](https://www.mylife.com), and then [opt out](https://www.mylife.com/privacyrequest). Another option is to email your removal request to <privacy@mylife.com> with your name and a link to your profile. MyLife will try to get you to create an account with a copy of your driver’s license to submit a profile removal request, and we’ve received reports that emailing the <info@mylife.com> or <removalrequests@mylife.com> email addresses will require a phone call to (888) 704-1900."
+  },
+  {
+   "name": "Nuwber",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://nuwber.com/removal/link",
+   "links": [
+    {
+     "label": "Find your information",
+     "url": "https://nuwber.com/"
+    },
+    {
+     "label": "removal form",
+     "url": "https://nuwber.com/removal/link"
+    }
+   ],
+   "instructions": "[Find your information](https://nuwber.com/). Try to opt out on the [removal form](https://nuwber.com/removal/link). Try \"filter by state\" to isolate the \"person\" URL you need. Don’t bother trying to get a full report; it’ll just waste your time with multiple steps and deceptive design trying to get you to pay for a subscription. If the URL you generate doesn't work in the form or you run across other problems, take a screenshot of your results and send them to <support@nuwber.com>, asking them "
+  },
+  {
+   "name": "Radaris",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://radaris.com/control-privacy",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://radaris.com/"
+    },
+    {
+     "label": "a series of forms",
+     "url": "https://radaris.com/control-privacy"
+    }
+   ],
+   "instructions": "Find [your information](https://radaris.com/). You can ignore sponsored links that take you to other sites. It is possible you do not have a Radaris listing even if you find sponsored links. Once you find your information you can remove it in one of two ways. If your information has a \"View Profile\" button, copy the URL. Use the URL to complete [a series of forms](https://radaris.com/control-privacy), hitting “next” and waiting for new pages to load. If your information does not have a \"View Pro"
+  },
+  {
+   "name": "SmartBackgroundChecks",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.smartbackgroundchecks.com/optout",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://www.smartbackgroundchecks.com/"
+    },
+    {
+     "label": "opt out",
+     "url": "https://www.smartbackgroundchecks.com/optout"
+    }
+   ],
+   "instructions": "Find [your information](https://www.smartbackgroundchecks.com/). Then, [opt out](https://www.smartbackgroundchecks.com/optout). This will likely also remove your information from PeopleFinders."
+  },
+  {
+   "name": "Spokeo",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial",
+    "charges-money"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": true,
+   "opt_out_url": "https://www.spokeo.com/optout",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://www.spokeo.com/search"
+    },
+    {
+     "label": "opt-out page",
+     "url": "https://www.spokeo.com/optout"
+    }
+   ],
+   "instructions": "Find [your information](https://www.spokeo.com/search) and remove your information by entering the URL of the profile you want removed and your email address on the [opt-out page](https://www.spokeo.com/optout). Make sure to scroll down to the grammatically incorrect “opt out your information” section. You will need to confirm your opt-out request by clicking on a link sent to you via email. Unfortunately, we’ve received reports that Spokeo retains removed information for paid accounts, even if "
+  },
+  {
+   "name": "That’s Them",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://thatsthem.com/optout",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://thatsthem.com/"
+    },
+    {
+     "label": "opt out",
+     "url": "https://thatsthem.com/optout"
+    }
+   ],
+   "instructions": "Find [your information](https://thatsthem.com/). If it shows up, try to [opt out](https://thatsthem.com/optout). Do not click on the Spokeo identity theft protection link, as it is a paid product."
+  },
+  {
+   "name": "White Pages",
+   "section": "People Search Sites",
+   "priority": [
+    "crucial",
+    "requires-phone",
+    "charges-money"
+   ],
+   "crucial": true,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": true,
+   "charges_money": true,
+   "opt_out_url": "https://www.whitepages.com/suppression_requests",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://www.whitepages.com/"
+    },
+    {
+     "label": "opt out",
+     "url": "https://www.whitepages.com/suppression_requests"
+    },
+    {
+     "label": "is available",
+     "url": "https://support.whitepages.com/hc/en-us/articles/115010106908-How-do-I-edit-or-remove-a-personal-listing"
+    },
+    {
+     "label": "send a request form",
+     "url": "https://support.whitepages.com/hc/en-us/requests/new"
+    },
+    {
+     "label": "411.com",
+     "url": "https://www.411.com/"
+    }
+   ],
+   "instructions": "Find [your information](https://www.whitepages.com/), and then [opt out](https://www.whitepages.com/suppression_requests). You will need to provide a phone number and enter an opt-out code when you receive the phone call. Opt-out information [is available](https://support.whitepages.com/hc/en-us/articles/115010106908-How-do-I-edit-or-remove-a-personal-listing). You can also [send a request form](https://support.whitepages.com/hc/en-us/requests/new). (I am including multiple options because these"
+  },
+  {
+   "name": "Acxiom",
+   "section": "People Search Sites",
+   "priority": [
+    "high-priority"
+   ],
+   "crucial": false,
+   "high_priority": true,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.acxiom.com/privacy/fr/",
+   "links": [
+    {
+     "label": "Portail des droits des consommateurs | Acxiom",
+     "url": "https://www.acxiom.com/privacy/fr/"
+    },
+    {
+     "label": "Portale delle preferenze dei consumatori | Acxiom",
+     "url": "https://www.acxiom.com/privacy/it/"
+    },
+    {
+     "label": "Portal de preferencia del consumidor | Acxiom",
+     "url": "https://www.acxiom.com/privacy/es/"
+    },
+    {
+     "label": "US Consumer Opt Out | Acxiom",
+     "url": "https://www.acxiom.com/optout/"
+    },
+    {
+     "label": "Acxiom Consumer International Rights Portal",
+     "url": "https://privacyportal.onetrust.com/webform/342ca6ac-4177-4827-b61e-19070296cbd3/6896cf25-6953-4500-9c69-5a8fb6f6f932"
+    }
+   ],
+   "instructions": "It is hard to find your own info for free, but people in some countries can opt out using the following links: [Portail des droits des consommateurs | Acxiom](https://www.acxiom.com/privacy/fr/) (France) [Portale delle preferenze dei consumatori | Acxiom](https://www.acxiom.com/privacy/it/) (Italy) [Portal de preferencia del consumidor | Acxiom](https://www.acxiom.com/privacy/es/) (Spain) [US Consumer Opt Out | Acxiom](https://www.acxiom.com/optout/) (U.S.) Users in Austria, Germany, India and S"
+  },
+  {
+   "name": "Advanced Background Checks",
+   "section": "People Search Sites",
+   "priority": [
+    "high-priority"
+   ],
+   "crucial": false,
+   "high_priority": true,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.advancedbackgroundchecks.com/removal",
+   "links": [
+    {
+     "label": "search for your information",
+     "url": "https://www.advancedbackgroundchecks.com"
+    },
+    {
+     "label": "remove your data",
+     "url": "https://www.advancedbackgroundchecks.com/removal"
+    }
+   ],
+   "instructions": "First, [search for your information](https://www.advancedbackgroundchecks.com). Remember that you can leave your city, state, and age blank. If your information shows up, [remove your data](https://www.advancedbackgroundchecks.com/removal)."
+  },
+  {
+   "name": "Ancestry.com",
+   "section": "People Search Sites",
+   "priority": [
+    "high-priority"
+   ],
+   "crucial": false,
+   "high_priority": true,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://support.ancestry.com/s/reportissue?language=en_US",
+   "links": [
+    {
+     "label": "Sign up for a free account",
+     "url": "https://www.ancestry.com/account/"
+    },
+    {
+     "label": "this content removal form",
+     "url": "https://support.ancestry.com/s/reportissue?language=en_US"
+    }
+   ],
+   "instructions": "While you can’t see all of your data without a paid account, Ancestry will delete information if you email links that would redirect you to the proper site if you had an account. [Sign up for a free account](https://www.ancestry.com/account/) (not a free trial!), and then search for your information on the sidebar. Click on everything that includes a state you have ever lived at, even if it’s not your current state. Cut and paste the URLs, even if they all direct to a sales page, and email them "
+  },
+  {
+   "name": "FamilyTreeNow",
+   "section": "People Search Sites",
+   "priority": [
+    "high-priority"
+   ],
+   "crucial": false,
+   "high_priority": true,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.familytreenow.com/optout",
+   "links": [
+    {
+     "label": "remove your information",
+     "url": "https://www.familytreenow.com/optout"
+    }
+   ],
+   "instructions": "Search for yourself and [remove your information](https://www.familytreenow.com/optout)."
+  },
+  {
+   "name": "FastPeopleSearch.com",
+   "section": "People Search Sites",
+   "priority": [
+    "high-priority"
+   ],
+   "crucial": false,
+   "high_priority": true,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.fastpeoplesearch.com/optout",
+   "links": [
+    {
+     "label": "Look for",
+     "url": "https://www.fastpeoplesearch.com/"
+    },
+    {
+     "label": "remove your information",
+     "url": "https://www.fastpeoplesearch.com/optout"
+    }
+   ],
+   "instructions": "[Look for](https://www.fastpeoplesearch.com/) and [remove your information](https://www.fastpeoplesearch.com/optout). You may need to solve a captcha."
+  },
+  {
+   "name": "USPhoneBook",
+   "section": "People Search Sites",
+   "priority": [
+    "high-priority"
+   ],
+   "crucial": false,
+   "high_priority": true,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.usphonebook.com/opt-out/",
+   "links": [
+    {
+     "label": "opt out",
+     "url": "https://www.usphonebook.com/opt-out/"
+    }
+   ],
+   "instructions": "Look for your number and [opt out](https://www.usphonebook.com/opt-out/)."
+  },
+  {
+   "name": "Archives",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.archives.com/Optout",
+   "links": [
+    {
+     "label": "sign up for a free trial",
+     "url": "https://www.archives.com/search/ancestor/checkout"
+    },
+    {
+     "label": "opt out",
+     "url": "https://www.archives.com/Optout"
+    }
+   ],
+   "instructions": "To find your information, you must [sign up for a free trial](https://www.archives.com/search/ancestor/checkout) (and then cancel). Then, [opt out](https://www.archives.com/Optout) if you found your data."
+  },
+  {
+   "name": "Classmates.com",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://help.classmates.com/hc/en-us/articles/115002224171-How-can-I-cancel-my-membership-",
+   "links": [
+    {
+     "label": "these instructions",
+     "url": "https://help.classmates.com/hc/en-us/articles/115002224171-How-can-I-cancel-my-membership-"
+    }
+   ],
+   "instructions": "Cancel your free or paid membership following [these instructions](https://help.classmates.com/hc/en-us/articles/115002224171-How-can-I-cancel-my-membership-)."
+  },
+  {
+   "name": "Cyber Background Checks",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.cyberbackgroundchecks.com/removal",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://www.cyberbackgroundchecks.com/"
+    },
+    {
+     "label": "opt out",
+     "url": "https://www.cyberbackgroundchecks.com/removal"
+    }
+   ],
+   "instructions": "Look for [your information](https://www.cyberbackgroundchecks.com/) and [opt out](https://www.cyberbackgroundchecks.com/removal)."
+  },
+  {
+   "name": "Facecheck",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://facecheck.id/Face-Search/RemoveMyPhotos",
+   "links": [
+    {
+     "label": "Facecheck.id",
+     "url": "https://Facecheck.id"
+    },
+    {
+     "label": "remove your face from its search engine",
+     "url": "https://facecheck.id/Face-Search/RemoveMyPhotos"
+    }
+   ],
+   "instructions": "[Facecheck.id](https://Facecheck.id) is reverse image search software that uses an uploaded image to locate your face across in photos and videos on major social media platforms. If this type of search is something you are concerned about, you can [remove your face from its search engine](https://facecheck.id/Face-Search/RemoveMyPhotos) by searching for your image, uploading a driver’s license or ID card (you can hide your name, address and ID number) or a selfie with your face and two fingers t"
+  },
+  {
+   "name": "FamilySearch",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://submit-irm.trustarc.com/services/validation/b8d6e704-e5b1-42a0-9f86-bbdec35939a1",
+   "links": [
+    {
+     "label": "Sign up for a free account",
+     "url": "https://www.familysearch.org/"
+    },
+    {
+     "label": "search historical records",
+     "url": "https://www.familysearch.org/search/"
+    },
+    {
+     "label": "submit this opt-out form",
+     "url": "https://submit-irm.trustarc.com/services/validation/b8d6e704-e5b1-42a0-9f86-bbdec35939a1"
+    }
+   ],
+   "instructions": "[Sign up for a free account](https://www.familysearch.org/) and [search historical records](https://www.familysearch.org/search/). Copy the URLs for the records with your information, and [submit this opt-out form](https://submit-irm.trustarc.com/services/validation/b8d6e704-e5b1-42a0-9f86-bbdec35939a1). You will need to verify your email address."
+  },
+  {
+   "name": "FreePeopleDirectory",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.spokeo.com/optout",
+   "links": [
+    {
+     "label": "Search for your information",
+     "url": "https://www.freepeopledirectory.com"
+    },
+    {
+     "label": "Spokeo’s opt-out page",
+     "url": "https://www.spokeo.com/optout"
+    }
+   ],
+   "instructions": "[Search for your information](https://www.freepeopledirectory.com). If you find it, you can opt out on [Spokeo’s opt-out page](https://www.spokeo.com/optout). Make sure to scroll down to the grammatically incorrect “opt out your information” section."
+  },
+  {
+   "name": "InfoTracer",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://infotracer.com/optout/",
+   "links": [
+    {
+     "label": "Find your information",
+     "url": "https://www.infotracer.com"
+    },
+    {
+     "label": "filling out the form",
+     "url": "https://infotracer.com/optout/"
+    },
+    {
+     "label": "a different form",
+     "url": "https://members.infotracer.com/tspec/shared/assets/data_opt_out_form.pdf"
+    }
+   ],
+   "instructions": "[Find your information](https://www.infotracer.com) and opt out by [filling out the form](https://infotracer.com/optout/). You can also mail in [a different form](https://members.infotracer.com/tspec/shared/assets/data_opt_out_form.pdf) or fax it to 1-617-933-9946."
+  },
+  {
+   "name": "National Public Data",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://nationalpublicdata.com/optout.html",
+   "links": [
+    {
+     "label": "Search for your data",
+     "url": "https://nationalpublicdata.com/search"
+    },
+    {
+     "label": "opt-out form",
+     "url": "https://nationalpublicdata.com/optout.html"
+    }
+   ],
+   "instructions": "[Search for your data](https://nationalpublicdata.com/search), copy the unique URL, and paste it in the [opt-out form](https://nationalpublicdata.com/optout.html). You’ll then need to share your email address and verify the opt-out request via email."
+  },
+  {
+   "name": "NeighborReport",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://neighbor.report/remove",
+   "links": [
+    {
+     "label": "Search for your name, address or phone number",
+     "url": "https://neighbor.report/"
+    },
+    {
+     "label": "remove the report",
+     "url": "https://neighbor.report/remove"
+    }
+   ],
+   "instructions": "[Search for your name, address or phone number](https://neighbor.report/), and then [remove the report](https://neighbor.report/remove). You will need to verify the opt-out request via email."
+  },
+  {
+   "name": "PeopleByName",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.peoplebyname.com/remove.php",
+   "links": [
+    {
+     "label": "Look up your name",
+     "url": "https://www.peoplebyname.com/people"
+    },
+    {
+     "label": "for each record",
+     "url": "https://www.peoplebyname.com/remove.php"
+    }
+   ],
+   "instructions": "[Look up your name](https://www.peoplebyname.com/people). Or, you can fill in your name in the URL like this: https://www.peoplebyname.com/people/[Last_Name]/[First_Name]. Opt out [for each record](https://www.peoplebyname.com/remove.php)."
+  },
+  {
+   "name": "PeopleSearchNow",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.peoplesearchnow.com/opt-out",
+   "links": [
+    {
+     "label": "opt out",
+     "url": "https://www.peoplesearchnow.com/opt-out"
+    }
+   ],
+   "instructions": "Find your information and [opt out](https://www.peoplesearchnow.com/opt-out)."
+  },
+  {
+   "name": "PimEyes",
+   "section": "People Search Sites",
+   "priority": [
+    "requires-id"
+   ],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": true,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://pimeyes.com/en/opt-out-request-form",
+   "links": [
+    {
+     "label": "uploading a photo",
+     "url": "https://pimeyes.com/"
+    },
+    {
+     "label": "upload an image of your face",
+     "url": "https://pimeyes.com/en/opt-out-request-form"
+    },
+    {
+     "label": "in its blog",
+     "url": "https://signal.org/blog/blur-tools/"
+    }
+   ],
+   "instructions": "PimEyes is an online face search engine that uses face recognition to perform a reverse image search, finding pictures of your face (or others like it) throughout the Internet. If you want to see if your photographs are in PimEyes’ database, consider [uploading a photo](https://pimeyes.com/). (I used a very public photo that I know is already online, but you can also take a photo with your camera—which PimEyes claims it does not store.)  To opt out, you’ll need to [upload an image of your face]("
+  },
+  {
+   "name": "PrivateEye",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.privateeye.com/removal",
+   "links": [
+    {
+     "label": "Look for your information",
+     "url": "https://www.privateeye.com/"
+    },
+    {
+     "label": "initiate the opt-out",
+     "url": "https://www.privateeye.com/removal"
+    }
+   ],
+   "instructions": "[Look for your information](https://www.privateeye.com/) and [initiate the opt-out](https://www.privateeye.com/removal), if needed. You will receive a link for a record removal form that you’ll have to fill out."
+  },
+  {
+   "name": "PrivateRecords",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.privaterecords.net/api/helper/optOutLight/search",
+   "links": [
+    {
+     "label": "Search for your name and state",
+     "url": "https://www.privaterecords.net/name/landing"
+    },
+    {
+     "label": "opt out",
+     "url": "https://www.privaterecords.net/api/helper/optOutLight/search"
+    }
+   ],
+   "instructions": "[Search for your name and state](https://www.privaterecords.net/name/landing) and [opt out](https://www.privaterecords.net/api/helper/optOutLight/search)."
+  },
+  {
+   "name": "PropertyRecs",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://dashboard.propertyrecs.com/opt-out",
+   "links": [
+    {
+     "label": "opt-out page",
+     "url": "https://dashboard.propertyrecs.com/opt-out"
+    }
+   ],
+   "instructions": "Search for your name and state in the [opt-out page](https://dashboard.propertyrecs.com/opt-out), then opt out if needed."
+  },
+  {
+   "name": "Rehold",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://rehold.com/",
+   "links": [
+    {
+     "label": "https://rehold.com/",
+     "url": "https://rehold.com/"
+    }
+   ],
+   "instructions": "Look up your home address here: [https://rehold.com/](https://rehold.com/). If there is a number or name next to it you’d like removed, click on  the red “remove” button next to it. You will need to enter your name and email address and solve a captcha."
+  },
+  {
+   "name": "Searchbug",
+   "section": "People Search Sites",
+   "priority": [
+    "charges-money"
+   ],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": true,
+   "opt_out_url": "",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://www.searchbug.com/"
+    },
+    {
+     "label": "contact form or chat link",
+     "url": "https://www.searchbug.com/contact-us.aspx"
+    }
+   ],
+   "instructions": "Unfortunately, you have to sign up with a credit card to search for [your information](https://www.searchbug.com/), though your first search is free. You can contact Searchbug using the [contact form or chat link](https://www.searchbug.com/contact-us.aspx) or via phone or text at (760) 454-7301 or via fax at (760) 454-7341 to ask them to block the display of your personal information."
+  },
+  {
+   "name": "SearchPeopleFree",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.searchpeoplefree.com/opt-out",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://www.searchpeoplefree.com/"
+    },
+    {
+     "label": "Opt out",
+     "url": "https://www.searchpeoplefree.com/opt-out"
+    }
+   ],
+   "instructions": "Find [your information](https://www.searchpeoplefree.com/), making sure to search by name, phone number, address and email address: [Opt out](https://www.searchpeoplefree.com/opt-out)."
+  },
+  {
+   "name": "SearchQuarry",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://members.searchquarry.com/removeMyData/",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://www.searchquarry.com/"
+    },
+    {
+     "label": "opt out",
+     "url": "https://members.searchquarry.com/removeMyData/"
+    }
+   ],
+   "instructions": "Find [your information](https://www.searchquarry.com/). If it’s listed, [opt out](https://members.searchquarry.com/removeMyData/) You will need to click the verification link in your inbox to finalize the opt out."
+  },
+  {
+   "name": "Social Catfish",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://socialcatfish.com/opt-out/",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://socialcatfish.com"
+    },
+    {
+     "label": "opt-out page",
+     "url": "https://socialcatfish.com/opt-out/"
+    }
+   ],
+   "instructions": "Find [your information](https://socialcatfish.com). Record the URL of each page that has your information. Then, go to the [opt-out page](https://socialcatfish.com/opt-out/) and scroll down to the instructions for removing URLs, email, phone number, and address. (Make sure to only ask for information to be removed if you already see it on the site.) You’ll need to provide your email address and click on a confirmation link to complete the opt-out process."
+  },
+  {
+   "name": "SpyFly",
+   "section": "People Search Sites",
+   "priority": [
+    "charges-money"
+   ],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": true,
+   "opt_out_url": "https://www.spyfly.com/help-center/remove-my-public-record",
+   "links": [
+    {
+     "label": "your data",
+     "url": "https://www.spyfly.com"
+    },
+    {
+     "label": "opt out",
+     "url": "https://www.spyfly.com/help-center/remove-my-public-record"
+    }
+   ],
+   "instructions": "Look for [your data](https://www.spyfly.com). Then, [opt out](https://www.spyfly.com/help-center/remove-my-public-record). You can also try emailing <support@spyfly.com>. You’ll need to provide your name, age, address, and email address. Make sure SpyFly has information you'd like removed before volunteering these things."
+  },
+  {
+   "name": "TruePeopleSearch.com",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.truepeoplesearch.com/removal",
+   "links": [
+    {
+     "label": "removal instructions",
+     "url": "https://www.truepeoplesearch.com/removal"
+    }
+   ],
+   "instructions": "Follow the [removal instructions](https://www.truepeoplesearch.com/removal). You will need to enter your  name, city and state, and email address, and then you’ll need to solve several captchas to see if you are listed, after which you can remove your information."
+  },
+  {
+   "name": "TruePeopleSearch.net",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "",
+   "links": [
+    {
+     "label": "information",
+     "url": "https://truepeoplesearch.net"
+    },
+    {
+     "label": "into this form",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCPggzv4iXE20iUjcr6vdVWxBOblCyGwDLcO-jZA5j2YF5fQ/viewform"
+    }
+   ],
+   "instructions": "First, look for your [information](https://truepeoplesearch.net). Make sure to close any additional pages the site opens, and do not click on any of the “top rated background search services” links. If your information shows up, opt out by entering the URL and other information [into this form](https://docs.google.com/forms/d/e/1FAIpQLSeCPggzv4iXE20iUjcr6vdVWxBOblCyGwDLcO-jZA5j2YF5fQ/viewform)."
+  },
+  {
+   "name": "United States Phone Book",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://www.unitedstatesphonebook.com/search.php"
+    },
+    {
+     "label": "in this page",
+     "url": "https://www.unitedstatesphonebook.com/contact.php"
+    }
+   ],
+   "instructions": "Search for [your information](https://www.unitedstatesphonebook.com/search.php). If your address is listed and you want it removed, enter the telephone number and zip code listed on the above site [in this page](https://www.unitedstatesphonebook.com/contact.php)."
+  },
+  {
+   "name": "UnMask",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://unmask.com/opt-out/",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://unmask.com/"
+    },
+    {
+     "label": "opt out form",
+     "url": "https://unmask.com/opt-out/"
+    }
+   ],
+   "instructions": "Search for [your information](https://unmask.com/). Once you find your entry, go to the [opt out form](https://unmask.com/opt-out/) where you'll enter your name, city, and state. They'll send a confirmation email with a link to finish the removal process. You'll need to solve a couple captchas along the way."
+  },
+  {
+   "name": "USA People Search",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.usa-people-search.com/removal",
+   "links": [
+    {
+     "label": "Find",
+     "url": "https://www.usa-people-search.com/"
+    },
+    {
+     "label": "remove your information",
+     "url": "https://www.usa-people-search.com/removal"
+    }
+   ],
+   "instructions": "[Find](https://www.usa-people-search.com/) and [remove your information](https://www.usa-people-search.com/removal)."
+  },
+  {
+   "name": "Veripages",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://veripages.com/inner/control-privacy",
+   "links": [
+    {
+     "label": "your information",
+     "url": "https://veripages.com/"
+    },
+    {
+     "label": "enter the profile URL",
+     "url": "https://veripages.com/inner/control-privacy"
+    }
+   ],
+   "instructions": "Find [your information](https://veripages.com/). To opt out, [enter the profile URL](https://veripages.com/inner/control-privacy), along with your name and email. You will need to fill out a captcha, and confirm the email link to finalize your request."
+  },
+  {
+   "name": "VoterRecords",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://voterrecords.com/",
+   "links": [
+    {
+     "label": "VoterRecords.com",
+     "url": "https://voterrecords.com/"
+    }
+   ],
+   "instructions": "Go to [VoterRecords.com](https://voterrecords.com/), find your information, scroll to the bottom of the page and click on the\"record opt-out\" link. This will lead to an opt-out form, which you’ll need to submit. You may receive a verification link you’ll need to click on to verify your opt-out request."
+  },
+  {
+   "name": "ZoomInfo",
+   "section": "People Search Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://privacyrequest.zoominfo.com/remove/verify",
+   "links": [
+    {
+     "label": "filling out this form",
+     "url": "https://privacyrequest.zoominfo.com/remove/verify"
+    },
+    {
+     "label": "https://www.privacyrights.org/data-brokers",
+     "url": "https://www.privacyrights.org/data-brokers"
+    },
+    {
+     "label": "https://nnedv.org/mdocs-posts/people-searches-data-brokers/",
+     "url": "https://nnedv.org/mdocs-posts/people-searches-data-brokers/"
+    },
+    {
+     "label": "https://opennpi.com/provider/",
+     "url": "https://opennpi.com/provider/"
+    },
+    {
+     "label": "https://opennpi.com/contact",
+     "url": "https://opennpi.com/contact"
+    },
+    {
+     "label": "edit",
+     "url": "https://support.doximity.com/hc/en-us/articles/9349631650323-How-to-Update-Edit-Your-Profile-on-the-Doximity-Website"
+    },
+    {
+     "label": "delete",
+     "url": "https://support.doximity.com/hc/en-us/articles/360039340393-How-to-Delete-Your-Doximity-Profile"
+    }
+   ],
+   "instructions": "Check to see if your information is on ZoomInfo by [filling out this form](https://privacyrequest.zoominfo.com/remove/verify). Opt out if it has an email on record—they will email you a code. ZoomInfo appears to have moved towards focusing primarily on business rather than individuals. If you’re a victim of violent crime or identity theft, it’s often possible to opt out of information that others can’t opt out of. You may, however, need to provide court orders or other information. It may be wor"
+  },
+  {
+   "name": "Consider freezing your credit, which prevents scammers from opening credit accounts in your name where credit reports are a necessary prerequisite to extending credit.",
+   "section": "Preventing Identity Theft & Opting Out of Marketing Sites",
+   "priority": [
+    "requires-phone"
+   ],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": true,
+   "charges_money": false,
+   "opt_out_url": "https://files.consumerfinance.gov/f/documents/cfpb_consumer-reporting-companies_list_2025.pdf",
+   "links": [
+    {
+     "label": "Consumer Financial Protection Bureau’s 2025 Consumer Reporting Company List",
+     "url": "https://files.consumerfinance.gov/f/documents/cfpb_consumer-reporting-companies_list_2025.pdf"
+    }
+   ],
+   "instructions": "To freeze your credit, you will need to provide personal information such as your name, address, date of birth, and social security number. Contact: - Equifax: 1 (800) 349-9960, <https://www.equifax.com/personal/credit-report-services/credit-freeze/> - Experian: 1 (888) 397‑3742, <https://www.experian.com/freeze/center.html>. - TransUnion: 1 (888) 909-8872, <https://www.transunion.com/credit-freeze/place-credit-freeze> or <https://service.transunion.com/dss/orderStep1_form.page> - Innovis: 1 (80"
+  },
+  {
+   "name": "Explore any privacy options offered by your state’s motor vehicle department.",
+   "section": "Preventing Identity Theft & Opting Out of Marketing Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "",
+   "links": [],
+   "instructions": ""
+  },
+  {
+   "name": "Contact your home and mobile phone companies to see if they offer privacy options, such as not listing your number on caller ID or allowing you to opt out of sales of phone numbers.",
+   "section": "Preventing Identity Theft & Opting Out of Marketing Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "",
+   "links": [],
+   "instructions": ""
+  },
+  {
+   "name": "Consider opting out of direct marketing and telemarketing.",
+   "section": "Preventing Identity Theft & Opting Out of Marketing Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://github.com/glamrock/data-brokers/blob/master/data-brokers.md",
+   "links": [
+    {
+     "label": "https://github.com/glamrock/data-brokers/blob/master/data-brokers.md",
+     "url": "https://github.com/glamrock/data-brokers/blob/master/data-brokers.md"
+    }
+   ],
+   "instructions": "This list, compiled by Griffin Boyce, has a lot of information on doing so: [https://github.com/glamrock/data-brokers/blob/master/data-brokers.md](https://github.com/glamrock/data-brokers/blob/master/data-brokers.md). It was last updated in 2019. You can also opt out of targeted ads using cookies and similar technology at the browser level at https://optout.aboutads.info."
+  },
+  {
+   "name": "Opt out of prescreened credit offers",
+   "section": "Preventing Identity Theft & Opting Out of Marketing Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.optoutprescreen.com/",
+   "links": [
+    {
+     "label": "https://www.optoutprescreen.com/",
+     "url": "https://www.optoutprescreen.com/"
+    }
+   ],
+   "instructions": "Follow the instructions at [https://www.optoutprescreen.com/](https://www.optoutprescreen.com/)"
+  },
+  {
+   "name": "Get on the Do Not Call Registry",
+   "section": "Preventing Identity Theft & Opting Out of Marketing Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://www.donotcall.gov/",
+   "links": [
+    {
+     "label": "https://www.donotcall.gov",
+     "url": "https://www.donotcall.gov/"
+    }
+   ],
+   "instructions": "[https://www.donotcall.gov](https://www.donotcall.gov/)"
+  },
+  {
+   "name": "Additional Options (Paid and Free)",
+   "section": "Preventing Identity Theft & Opting Out of Marketing Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://easyoptouts.com/",
+   "links": [
+    {
+     "label": "EasyOptOuts",
+     "url": "https://easyoptouts.com/"
+    },
+    {
+     "label": "this handy chart",
+     "url": "https://docs.google.com/spreadsheets/d/115L6LpQg_UX638IyUfdwGhRS7dIU3lKwz6fjAcDtE-0/"
+    },
+    {
+     "label": "PaperKarma",
+     "url": "https://www.paperkarma.com/product/paperkarma-subscription/"
+    },
+    {
+     "label": "Valpak coupon packs",
+     "url": "https://www.valpak.com/remove-address"
+    },
+    {
+     "label": "https://www.catalogchoice.org/",
+     "url": "https://www.catalogchoice.org/"
+    },
+    {
+     "label": "DMAChoice",
+     "url": "https://dmachoice.org/static/consumer_choice_tools.php"
+    },
+    {
+     "label": "here",
+     "url": "https://www.ims-dm.com/cgi/ddnc.php"
+    }
+   ],
+   "instructions": "While there are over a dozen different data broker opt-out services, I personally use and recommend [EasyOptOuts](https://easyoptouts.com/). In general, note that removal services are not comprehensive, as some data brokers do not allow third parties to remove listings, and removal services do not include every data broker on this list, let alone outside of it. You can fill in the gaps using [this handy chart](https://docs.google.com/spreadsheets/d/115L6LpQg_UX638IyUfdwGhRS7dIU3lKwz6fjAcDtE-0/)."
+  },
+  {
+   "name": "Additional Resources",
+   "section": "Preventing Identity Theft & Opting Out of Marketing Sites",
+   "priority": [],
+   "crucial": false,
+   "high_priority": false,
+   "requires_id": false,
+   "requires_phone": false,
+   "charges_money": false,
+   "opt_out_url": "https://epic.org/wp-content/uploads/2026/05/Good-Luck-Opting-Out-Manipulative-Design-Patterns-in-Opt-Out-Processes.pdf",
+   "links": [
+    {
+     "label": "_Good Luck Opting Out: Manipulative Design Patterns in Opt-Out Processes_",
+     "url": "https://epic.org/wp-content/uploads/2026/05/Good-Luck-Opting-Out-Manipulative-Design-Patterns-in-Opt-Out-Processes.pdf"
+    },
+    {
+     "label": "what my privacy and security stack actually looks like",
+     "url": "https://blog.yaelwrites.com/what-my-privacy-and-security-stack-actually-looks-like/"
+    },
+    {
+     "label": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/"
+    }
+   ],
+   "instructions": "EPIC released a new report, [_Good Luck Opting Out: Manipulative Design Patterns in Opt-Out Processes_](https://epic.org/wp-content/uploads/2026/05/Good-Luck-Opting-Out-Manipulative-Design-Patterns-in-Opt-Out-Processes.pdf) by Justin Sherman and Caroline Kraczon, about the manipulative design patterns in opt-out processes (which you are likely intimately familiar with). I wrote a blog post about [what my privacy and security stack actually looks like](https://blog.yaelwrites.com/what-my-privacy-"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+name,section,crucial,high_priority,requires_id,requires_phone,charges_money,opt_out_url
+BeenVerified,People Search Sites,True,False,False,False,False,https://www.beenverified.com/app/optout/search
+CheckPeople,People Search Sites,True,False,False,False,False,https://checkpeople.com/privacy-rights
+Clustal,People Search Sites,True,False,False,False,False,https://www.clustal.org/privacy-control
+ClustrMaps,People Search Sites,True,False,False,False,False,https://clustrmaps.com/bl/opt-out
+Intelius,People Search Sites,True,False,False,False,False,https://suppression.peopleconnect.us/login
+Men Stopping Violence,People Search Sites,True,False,False,False,False,https://www.menstoppingviolence.org/opt-out/
+MyLife,People Search Sites,True,False,False,True,False,https://www.mylife.com/privacyrequest
+Nuwber,People Search Sites,True,False,False,False,False,https://nuwber.com/removal/link
+Radaris,People Search Sites,True,False,False,False,False,https://radaris.com/control-privacy
+SmartBackgroundChecks,People Search Sites,True,False,False,False,False,https://www.smartbackgroundchecks.com/optout
+Spokeo,People Search Sites,True,False,False,False,True,https://www.spokeo.com/optout
+That’s Them,People Search Sites,True,False,False,False,False,https://thatsthem.com/optout
+White Pages,People Search Sites,True,False,False,True,True,https://www.whitepages.com/suppression_requests
+Acxiom,People Search Sites,False,True,False,False,False,https://www.acxiom.com/privacy/fr/
+Advanced Background Checks,People Search Sites,False,True,False,False,False,https://www.advancedbackgroundchecks.com/removal
+Ancestry.com,People Search Sites,False,True,False,False,False,https://support.ancestry.com/s/reportissue?language=en_US
+FamilyTreeNow,People Search Sites,False,True,False,False,False,https://www.familytreenow.com/optout
+FastPeopleSearch.com,People Search Sites,False,True,False,False,False,https://www.fastpeoplesearch.com/optout
+USPhoneBook,People Search Sites,False,True,False,False,False,https://www.usphonebook.com/opt-out/
+Archives,People Search Sites,False,False,False,False,False,https://www.archives.com/Optout
+Classmates.com,People Search Sites,False,False,False,False,False,https://help.classmates.com/hc/en-us/articles/115002224171-How-can-I-cancel-my-membership-
+Cyber Background Checks,People Search Sites,False,False,False,False,False,https://www.cyberbackgroundchecks.com/removal
+Facecheck,People Search Sites,False,False,False,False,False,https://facecheck.id/Face-Search/RemoveMyPhotos
+FamilySearch,People Search Sites,False,False,False,False,False,https://submit-irm.trustarc.com/services/validation/b8d6e704-e5b1-42a0-9f86-bbdec35939a1
+FreePeopleDirectory,People Search Sites,False,False,False,False,False,https://www.spokeo.com/optout
+InfoTracer,People Search Sites,False,False,False,False,False,https://infotracer.com/optout/
+National Public Data,People Search Sites,False,False,False,False,False,https://nationalpublicdata.com/optout.html
+NeighborReport,People Search Sites,False,False,False,False,False,https://neighbor.report/remove
+PeopleByName,People Search Sites,False,False,False,False,False,https://www.peoplebyname.com/remove.php
+PeopleSearchNow,People Search Sites,False,False,False,False,False,https://www.peoplesearchnow.com/opt-out
+PimEyes,People Search Sites,False,False,True,False,False,https://pimeyes.com/en/opt-out-request-form
+PrivateEye,People Search Sites,False,False,False,False,False,https://www.privateeye.com/removal
+PrivateRecords,People Search Sites,False,False,False,False,False,https://www.privaterecords.net/api/helper/optOutLight/search
+PropertyRecs,People Search Sites,False,False,False,False,False,https://dashboard.propertyrecs.com/opt-out
+Rehold,People Search Sites,False,False,False,False,False,https://rehold.com/
+Searchbug,People Search Sites,False,False,False,False,True,
+SearchPeopleFree,People Search Sites,False,False,False,False,False,https://www.searchpeoplefree.com/opt-out
+SearchQuarry,People Search Sites,False,False,False,False,False,https://members.searchquarry.com/removeMyData/
+Social Catfish,People Search Sites,False,False,False,False,False,https://socialcatfish.com/opt-out/
+SpyFly,People Search Sites,False,False,False,False,True,https://www.spyfly.com/help-center/remove-my-public-record
+TruePeopleSearch.com,People Search Sites,False,False,False,False,False,https://www.truepeoplesearch.com/removal
+TruePeopleSearch.net,People Search Sites,False,False,False,False,False,
+United States Phone Book,People Search Sites,False,False,False,False,False,
+UnMask,People Search Sites,False,False,False,False,False,https://unmask.com/opt-out/
+USA People Search,People Search Sites,False,False,False,False,False,https://www.usa-people-search.com/removal
+Veripages,People Search Sites,False,False,False,False,False,https://veripages.com/inner/control-privacy
+VoterRecords,People Search Sites,False,False,False,False,False,https://voterrecords.com/
+ZoomInfo,People Search Sites,False,False,False,False,False,https://privacyrequest.zoominfo.com/remove/verify
+"Consider freezing your credit, which prevents scammers from opening credit accounts in your name where credit reports are a necessary prerequisite to extending credit.",Preventing Identity Theft & Opting Out of Marketing Sites,False,False,False,True,False,https://files.consumerfinance.gov/f/documents/cfpb_consumer-reporting-companies_list_2025.pdf
+Explore any privacy options offered by your state’s motor vehicle department.,Preventing Identity Theft & Opting Out of Marketing Sites,False,False,False,False,False,
+"Contact your home and mobile phone companies to see if they offer privacy options, such as not listing your number on caller ID or allowing you to opt out of sales of phone numbers.",Preventing Identity Theft & Opting Out of Marketing Sites,False,False,False,False,False,
+Consider opting out of direct marketing and telemarketing.,Preventing Identity Theft & Opting Out of Marketing Sites,False,False,False,False,False,https://github.com/glamrock/data-brokers/blob/master/data-brokers.md
+Opt out of prescreened credit offers,Preventing Identity Theft & Opting Out of Marketing Sites,False,False,False,False,False,https://www.optoutprescreen.com/
+Get on the Do Not Call Registry,Preventing Identity Theft & Opting Out of Marketing Sites,False,False,False,False,False,https://www.donotcall.gov/
+Additional Options (Paid and Free),Preventing Identity Theft & Opting Out of Marketing Sites,False,False,False,False,False,https://easyoptouts.com/
+Additional Resources,Preventing Identity Theft & Opting Out of Marketing Sites,False,False,False,False,False,https://epic.org/wp-content/uploads/2026/05/Good-Luck-Opting-Out-Manipulative-Design-Patterns-in-Opt-Out-Processes.pdf
